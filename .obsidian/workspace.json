@@ -1,0 +1,357 @@
+{
+  "main": {
+    "id": "4b79c231d1924fa6",
+    "type": "split",
+    "children": [
+      {
+        "id": "fd09139ab68b663a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "53be069c69123537",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Interview Prep/Plan/Plan Outline.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Plan Outline"
+            }
+          },
+          {
+            "id": "03b28687b75fea88",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Interview Prep/Interviews/Topics/Core Java/JVM & Memory — Complete Interview Prep Guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "JVM & Memory — Complete Interview Prep Guide"
+            }
+          },
+          {
+            "id": "5917895c90a515c7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Interview Prep/Interviews/Topics/Core Java/Java Strings.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Java Strings"
+            }
+          },
+          {
+            "id": "90fb8d089a034652",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Interview Prep/Interviews/Topics/Backend/Scenario & Design Questions — Complete Interview Prep Guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Scenario & Design Questions — Complete Interview Prep Guide"
+            }
+          },
+          {
+            "id": "1cc58f2cb464633d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DDIA/Chapter 1 - Reliable, Scalable, and Maintainable Applications.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Chapter 1 - Reliable, Scalable, and Maintainable Applications"
+            }
+          },
+          {
+            "id": "d866db900fd9ace9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Interview Prep/Interviews/Topics/Backend/Scenario & Design Questions — Complete Interview Prep Guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Scenario & Design Questions — Complete Interview Prep Guide"
+            }
+          },
+          {
+            "id": "94098f3a455fd965",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Spring/Spring Data/Spring Data JPA.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Spring Data JPA"
+            }
+          },
+          {
+            "id": "d57957c2ac30b4f1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Interview Prep/Interviews/Topics/Core Java/OOP + Java Basics + Modifiers + String — Complete Interview Prep Guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "OOP + Java Basics + Modifiers + String — Complete Interview Prep Guide"
+            }
+          },
+          {
+            "id": "a022a11aa9b5dd44",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Interview Prep/Interviews/Topics/Backend/Scenario & Design Questions — Complete Interview Prep Guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Scenario & Design Questions — Complete Interview Prep Guide"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "77d30a3a9964502a",
+    "type": "split",
+    "children": [
+      {
+        "id": "d79194087fd8658b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "be0d2fe4329faf47",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "fb1ecd838d932b01",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#things-to-study",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d7cc963a8cf58f7d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 389.5
+  },
+  "right": {
+    "id": "e07cdfae34ba50ae",
+    "type": "split",
+    "children": [
+      {
+        "id": "76d1ac0b25107e64",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f8236fca7d7c0ee8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "ITI/Interviews/Java Backend Engineer — Interview Simulation.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Java Backend Engineer — Interview Simulation"
+            }
+          },
+          {
+            "id": "f2aa48aaadae6f21",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "02. Custom Identifier Generators.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 02. Custom Identifier Generators"
+            }
+          },
+          {
+            "id": "0eac83c0f463c895",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "dd533f3c18f2a43e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c47bb7884578ec70",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "02. Custom Identifier Generators.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 02. Custom Identifier Generators"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "github-sync:Sync with Remote": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "1cc58f2cb464633d",
+  "lastOpenFiles": [
+    "DDIA/Chapter 1 - Reliable, Scalable, and Maintainable Applications.md",
+    "DDIA",
+    "Interview Prep/Interviews/Topics/Core Java/Java Concurrency & Multithreading — Complete Interview Prep Guide.md",
+    "Interview Prep/Java Spring Boot Interview Prep.md",
+    "Interview Prep/Interviews/Topics/Core Java/JVM & Memory — Complete Interview Prep Guide.md",
+    "Spring/Spring Boot/Spring Boot.md",
+    "Spring/Spring Core/Spring Core.md",
+    "Interview Prep/Interviews/Topics/Backend/Scenario & Design Questions — Complete Interview Prep Guide.md",
+    "Spring/Spring Data/Spring Data JPA.md",
+    "Interview Prep/Interviews/Topics/Spring/Spring Data — Complete Interview Prep Guide.md",
+    "Attachments/Spring Core-1785424619459.webp",
+    "Spring Framework — Core, Comprehensive Guide.md",
+    "Interview Prep/Java Backend Engineer.md",
+    "Interview Prep/Plan/Plan Outline.md",
+    "Interview Prep/Concurrency Notes.md",
+    "Interview Prep/Java, Spring , Microservices — Interview Questions with Answers.md",
+    "Interview Prep/Interviews/Study Guides/Open-Ended Questions & Use Case Scenarios — Interview Study Guide.md",
+    "Previous Intakes/Java Job Fair questions-44.pdf",
+    "Previous Intakes/Untitled.md",
+    "Previous Intakes/Java Job Fair — Interview Model Answers.md",
+    "Excalidraw/Drawing 2026-07-30 15.42.28.excalidraw.md",
+    "Interview Prep/Interviews/Topics/Core Java/Java Strings.md",
+    "Excalidraw",
+    "Study",
+    "Interview Prep/Interviews/Topics/Core Java/Java Generics — Complete Interview Prep Guide.md",
+    "Interview Prep/Interviews/Topics/Core Java/Java 8+ Features — Complete Interview Prep Guide.md",
+    "Interview Prep/Interviews/Topics/Backend",
+    "Interview Prep/Interviews/Topics/Core Java/OOP + Java Basics + Modifiers + String — Complete Interview Prep Guide.md",
+    "Interview Prep/Interviews/Topics/Maven/Maven — Complete Interview Prep Guide.md",
+    "Interview Prep/Interviews/Study Guides/Java Backend Engineer — Complete Study Guide.md",
+    "Interview Prep/Interviews/Topics/Spring/Spring AOP — Complete Interview Prep Guide.md",
+    "Interview Prep/Interviews/Topics/Spring/Spring Boot — Complete Interview Prep Guide.md",
+    "New Text Document.txt",
+    "Interview Prep/Interviews/Topics/Maven",
+    "Spring/Spring MVC",
+    "Spring/Spring Security",
+    "Spring/Spring Core",
+    "Attachments/Pasted image 20260615113231.png",
+    "Attachments/CareerPilot — Functional Spec & API Contract-1784991826445.webp",
+    "Attachments/Pasted image 20260627135338.png",
+    "Attachments/Pasted image 20260628125819.png",
+    "Pasted image 20260628125206.png",
+    "Pasted image 20260628124604.png",
+    "Attachments/Pasted image 20260627120028.png",
+    "Attachments/Pasted image 20260625234927.png",
+    "Attachments/Pasted image 20260619233125.png",
+    "Untitled/Untitled.canvas"
+  ]
+}

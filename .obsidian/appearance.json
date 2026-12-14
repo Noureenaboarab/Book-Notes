@@ -1,0 +1,9 @@
+{
+  "interfaceFontFamily": "roboto",
+  "textFontFamily": "Roboto",
+  "monospaceFontFamily": "JetBrains Mono",
+  "baseFontSize": 18,
+  "cssTheme": "Soft Paper",
+  "theme": "moonstone",
+  "showRibbon": true
+}
